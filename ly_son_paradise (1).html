@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LY SON PARADISE – khám phá đảo Lý Sơn, cảnh đẹp, văn hóa, ẩm thực và lịch trình du lịch 3 ngày 2 đêm.">
+<title>LY SON PARADISE | Viên ngọc xanh giữa biển khơi</title>
+<style>
+:root{--ocean:#063b52;--sea:#087e91;--aqua:#dff7f5;--sand:#fff4df;--gold:#ffc857;--ink:#18313b;--muted:#647b83;--white:#fff}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7fbfc;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:50;background:#fffF;box-shadow:0 5px 25px #042f4014;backdrop-filter:blur(12px)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:14px 0}
+.logo{font-weight:900;letter-spacing:1px;color:var(--ocean);font-size:1.15rem;white-space:nowrap}
+.logo span{color:#e39b25}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px}
+nav a{font-size:.86rem;font-weight:700;padding:8px 10px;border-radius:22px;color:#31545e}
+nav a:hover{background:var(--aqua);color:var(--ocean)}
+.hero{min-height:650px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,#042f40d9 0%,#042f4080 52%,#042f4020 100%),url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2000&q=90') center/cover}
+.hero-content{max-width:760px;padding:100px 0}
+.kicker{text-transform:uppercase;letter-spacing:3px;color:#ffdc8a;font-weight:800;font-size:.8rem}
+h1{font-size:clamp(2.7rem,7vw,5.8rem);line-height:1.02;margin:15px 0 20px;letter-spacing:-2px}
+.hero p{font-size:1.2rem;max-width:650px;color:#effcff}
+.hero-quote{font-size:1.05rem;font-weight:800;color:#ffe2a0;margin-top:20px}
+.btn{display:inline-block;margin:12px 8px 0 0;padding:13px 22px;border-radius:30px;background:var(--gold);color:#18313b;font-weight:800;border:0;cursor:pointer}
+.btn.alt{background:#ffffff20;color:white;border:1px solid #ffffffa0}
+section{padding:78px 0}
+.section-top{max-width:760px;margin:0 auto 35px;text-align:center}
+.eyebrow{color:var(--sea);font-size:.78rem;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(2rem,4vw,3rem);line-height:1.15;color:var(--ocean);margin:9px 0 14px}
+h3{color:var(--ocean);margin:0 0 8px}
+.section-top p,.muted{color:var(--muted)}
+.intro-grid,.split{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
+.photo{width:100%;height:390px;object-fit:cover;border-radius:22px;box-shadow:0 18px 45px #063b5220}
+.note{background:var(--sand);padding:22px 25px;border-radius:15px;border-left:5px solid var(--gold);margin-top:20px}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
+.feature{background:#ffffffdc;padding:20px;border-radius:16px;text-align:center;box-shadow:0 7px 25px #063b520b}
+.feature strong{display:block;color:var(--sea);font-size:1.7rem}
+.bg-aqua{background:linear-gradient(135deg,#e9fbf8,#f5ffff)}
+.bg-sand{background:var(--sand)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 9px 30px #063b5210;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #063b5220}
+.card img{width:100%;height:205px;object-fit:cover;display:block}
+.card-body{padding:20px}
+.pill{display:inline-block;background:var(--aqua);color:var(--sea);font-size:.74rem;font-weight:900;padding:4px 10px;border-radius:30px;margin-bottom:9px}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:0}
+.story{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.story article{background:#fff;padding:25px;border-radius:16px;border:1px solid #e7f0f1}
+.icon{font-size:1.8rem}
+.food-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.food{background:white;border-radius:15px;padding:22px;box-shadow:0 8px 25px #063b520c}
+.food .emoji{font-size:2.2rem}
+.timeline{max-width:850px;margin:auto;position:relative;border-left:3px solid var(--sea);padding-left:28px}
+.day{position:relative;background:#fff;padding:23px 25px;margin:0 0 22px;border-radius:15px;box-shadow:0 8px 25px #063b520c}
+.day:before{content:"";position:absolute;left:-38px;top:27px;width:16px;height:16px;background:var(--gold);border:4px solid white;border-radius:50%}
+.day h3{margin-bottom:8px}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review{background:white;border-radius:18px;padding:24px;box-shadow:0 8px 25px #063b520c}
+.stars{color:#efa900;letter-spacing:2px;font-size:1.05rem}
+.review p{font-style:italic;color:#526a72}
+.person{display:flex;align-items:center;gap:12px;margin-top:18px}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--aqua);display:grid;place-items:center;font-weight:900;color:var(--sea)}
+.person small{display:block;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-auto-rows:190px;gap:14px}
+.gallery img{width:100%;height:100%;object-fit:cover;border-radius:15px}
+.gallery img:first-child{grid-row:span 2}
+.cta{background:linear-gradient(120deg,#063b52,#087e91);color:white;text-align:center;padding:70px 20px}
+.cta h2{color:white}.cta p{color:#d8f4f5;max-width:720px;margin:0 auto}
+.contact{max-width:720px;margin:auto;background:white;padding:28px;border-radius:18px;box-shadow:0 8px 30px #063b5210}
+label{font-weight:700;display:block;margin:12px 0 5px}
+input,textarea,select{width:100%;padding:13px;border:1px solid #cbdde0;border-radius:9px;font:inherit}
+textarea{min-height:110px}
+footer{background:#042f40;color:#d7edef;padding:35px 0}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer small{color:#a9c9cf}
+.disclaimer{font-size:.83rem;color:#6c7f85;background:#eef5f6;padding:13px 16px;border-radius:10px;margin-top:22px}
+@media(max-width:950px){.cards,.food-grid{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.nav{align-items:flex-start;flex-direction:column}nav{justify-content:flex-start}.hero{min-height:560px}.intro-grid,.split{grid-template-columns:1fr}.reviews{grid-template-columns:1fr}.story{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.gallery img:first-child{grid-row:span 1}.photo{height:280px}section{padding:55px 0}}
+@media(max-width:460px){.cards,.food-grid{grid-template-columns:1fr}.features{grid-template-columns:1fr 1fr}nav a{font-size:.78rem;padding:7px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#home">LY SON <span>PARADISE</span></a>
+  <nav>
+   <a href="#home">Trang chủ</a><a href="#khampha">Khám phá</a><a href="#vanhoa">Văn hóa</a><a href="#amthuc">Ẩm thực</a><a href="#trainghiem">Trải nghiệm</a><a href="#lichtrinh">Lịch trình</a><a href="#reviews">Đánh giá</a><a href="#xanh">Du lịch xanh</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-content">
+  <div class="kicker">Quảng Ngãi · Việt Nam</div>
+  <h1>LY SON<br>PARADISE</h1>
+  <p>Viên ngọc xanh giữa biển khơi – nơi sắc xanh đại dương, dấu tích núi lửa và những câu chuyện văn hóa biển đảo cùng tạo nên một hành trình khó quên.</p>
+  <a class="btn" href="#khampha">Bắt đầu khám phá</a>
+  <a class="btn alt" href="#lichtrinh">Xem lịch trình 3N2Đ</a>
+  <div class="hero-quote">“Lý Sơn – Đi để yêu biển, đến để nhớ mãi!”</div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="intro-grid">
+   <div>
+    <div class="eyebrow">01 · Xin chào Lý Sơn</div>
+    <h2>Một hòn đảo nhỏ, ngàn điều thương nhớ</h2>
+    <p>Có một hòn đảo nhỏ giữa biển khơi, nơi thiên nhiên vẽ nên bức tranh tuyệt đẹp bằng màu xanh của đại dương, sắc trắng của mây trời và ánh vàng của nắng. Nơi ấy chính là đảo Lý Sơn – viên ngọc quý của biển đảo Việt Nam.</p>
+    <p>Lý Sơn thuộc tỉnh Quảng Ngãi, nổi tiếng với làn nước biển trong xanh, những vách đá núi lửa kỳ vĩ, bãi biển hoang sơ và nền văn hóa biển đảo đặc sắc.</p>
+    <p>Không chỉ là một điểm đến du lịch hấp dẫn, Lý Sơn còn mang trong mình những câu chuyện lịch sử hào hùng về chủ quyền biển đảo, tinh thần kiên cường của những người dân miền biển.</p>
+    <div class="note"><strong>Lý Sơn – Đi để yêu biển, đến để nhớ mãi!</strong></div>
+   </div>
+   <img class="photo" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1100&q=85" alt="Phong cảnh biển và núi trong ánh nắng">
+  </div>
+  <div class="features">
+   <div class="feature"><strong>01</strong><span>Thiên nhiên núi lửa</span></div>
+   <div class="feature"><strong>02</strong><span>Văn hóa biển đảo</span></div>
+   <div class="feature"><strong>03</strong><span>Ẩm thực đặc sắc</span></div>
+   <div class="feature"><strong>04</strong><span>Trải nghiệm đáng nhớ</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="bg-aqua" id="khampha">
+ <div class="wrap">
+  <div class="section-top"><div class="eyebrow">02 · Điểm đến nổi bật</div><h2>Khám phá những tuyệt tác của thiên nhiên</h2><p>Mỗi địa danh đều mang một vẻ đẹp riêng, tạo nên sức hút đặc biệt khiến du khách muốn một lần đặt chân đến Lý Sơn.</p></div>
+  <div class="cards">
+   <article class="card"><img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85" alt="Vòm đá bên biển"><div class="card-body"><span class="pill">Check-in</span><h3>Cổng Tò Vò</h3><p>Vòm đá tự nhiên độc đáo được hình thành từ hoạt động núi lửa. Đây là địa điểm check-in nổi tiếng, đặc biệt thơ mộng vào lúc hoàng hôn.</p></div></article>
+   <article class="card"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="Sóng biển xanh"><div class="card-body"><span class="pill">Thiên nhiên</span><h3>Hang Câu</h3><p>Nổi bật với những vách đá trầm tích hùng vĩ, làn nước biển xanh ngọc và cảnh quan thiên nhiên hoang sơ.</p></div></article>
+   <article class="card"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Núi nhìn ra biển"><div class="card-body"><span class="pill">Ngắm toàn cảnh</span><h3>Núi Thới Lới</h3><p>Một trong những điểm cao nổi bật trên đảo, nơi du khách có thể ngắm nhìn toàn cảnh biển trời Lý Sơn từ trên cao.</p></div></article>
+   <article class="card"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Bãi biển trong xanh"><div class="card-body"><span class="pill">Biển xanh</span><h3>Đảo Bé (An Bình)</h3><p>Được ví như thiên đường giữa biển khơi với làn nước trong veo, bãi đá tự nhiên và vẻ đẹp bình yên, thơ mộng.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="vanhoa">
+ <div class="wrap">
+  <div class="split">
+   <img class="photo" src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1100&q=85" alt="Làng ven biển">
+   <div><div class="eyebrow">03 · Văn hóa và lịch sử</div><h2>Niềm tự hào từ những người con biển đảo</h2>
+    <p>Lý Sơn không chỉ đẹp bởi thiên nhiên mà còn là vùng đất mang đậm dấu ấn lịch sử dân tộc. Đây là quê hương của những đội hùng binh Hoàng Sa năm xưa, những người đã vượt sóng gió ra khơi thực thi nhiệm vụ bảo vệ chủ quyền biển đảo của Tổ quốc.</p>
+    <p>Khi đến Lý Sơn, du khách có thể tìm hiểu về:</p>
+    <ul><li>Đội Hoàng Sa kiêm quản Bắc Hải và những dấu ấn lịch sử.</li><li>Âm Linh Tự – nơi tưởng nhớ những người lính Hoàng Sa.</li><li>Lễ Khao lề thế lính Hoàng Sa – nghi lễ truyền thống thể hiện lòng tri ân của người dân.</li><li>Đời sống ngư dân với những làng chài bình dị và nghề đánh bắt hải sản truyền thống.</li></ul>
+   </div>
+  </div>
+  <div class="note"><strong>Đến Lý Sơn,</strong> chúng ta không chỉ ngắm nhìn vẻ đẹp biển đảo mà còn cảm nhận sâu sắc tình yêu quê hương và niềm tự hào dân tộc.</div>
+ </div>
+</section>
+
+<section class="bg-sand" id="amthuc">
+ <div class="wrap">
+  <div class="section-top"><div class="eyebrow">04 · Hương vị địa phương</div><h2>Ẩm thực Lý Sơn – Hương vị khó quên</h2><p>Sự kết hợp độc đáo giữa nguồn hải sản tươi ngon và những đặc sản địa phương.</p></div>
+  <div class="food-grid">
+   <article class="food"><div class="emoji">🧄</div><h3>Gỏi tỏi</h3><p>Món ăn đặc trưng được chế biến từ thân cây tỏi non, mang hương vị riêng biệt.</p></article>
+   <article class="food"><div class="emoji">🦐</div><h3>Hải sản tươi sống</h3><p>Tôm, cua, cá, mực được đánh bắt từ vùng biển địa phương.</p></article>
+   <article class="food"><div class="emoji">🌿</div><h3>Gỏi rong biển</h3><p>Món ăn thanh mát, mang đậm hương vị đại dương.</p></article>
+   <article class="food"><div class="emoji">🧄</div><h3>Tỏi Lý Sơn</h3><p>Đặc sản nổi tiếng được trồng trên vùng đất hình thành từ nham thạch núi lửa.</p></article>
+  </div>
+  <p class="muted" style="text-align:center;margin-top:22px">Mỗi món ăn không chỉ hấp dẫn bởi hương vị mà còn chứa đựng nét văn hóa ẩm thực đặc trưng của người dân đảo.</p>
+ </div>
+</section>
+
+<section id="trainghiem">
+ <div class="wrap">
+  <div class="section-top"><div class="eyebrow">05 · Chạm vào trải nghiệm</div><h2>Những khoảnh khắc không thể bỏ lỡ</h2><p>Tạm rời xa nhịp sống ồn ào, tận hưởng những khoảnh khắc bình yên bên gia đình và bạn bè.</p></div>
+  <div class="story">
+   <article><div class="icon">🤿</div><h3>Lặn ngắm san hô</h3><p>Khám phá thế giới đại dương tại khu vực được phép và có hướng dẫn an toàn.</p></article>
+   <article><div class="icon">🏄</div><h3>Chèo SUP và tắm biển</h3><p>Vui chơi tại Đảo Bé, cảm nhận làn nước trong xanh và không khí biển trong lành.</p></article>
+   <article><div class="icon">🌅</div><h3>Ngắm bình minh, hoàng hôn</h3><p>Đón ánh mặt trời trên biển và săn khoảnh khắc hoàng hôn tại Cổng Tò Vò.</p></article>
+   <article><div class="icon">📸</div><h3>Khám phá đồng tỏi</h3><p>Check-in những cánh đồng tỏi xanh mướt và tìm hiểu nghề trồng tỏi của người dân.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="bg-aqua" id="lichtrinh">
+ <div class="wrap">
+  <div class="section-top"><div class="eyebrow">06 · Hành trình gợi ý</div><h2>Lý Sơn 3 ngày 2 đêm</h2><p>Lịch trình tham khảo để cân bằng giữa khám phá thiên nhiên, trải nghiệm biển và tìm hiểu lịch sử.</p></div>
+  <div class="timeline">
+   <article class="day"><span class="pill">NGÀY 1</span><h3>Khởi đầu hành trình</h3><ul><li>Di chuyển đến cảng Sa Kỳ và đi tàu cao tốc ra đảo.</li><li>Nhận phòng, nghỉ ngơi và thưởng thức hải sản.</li><li>Tham quan Cổng Tò Vò, ngắm hoàng hôn.</li></ul></article>
+   <article class="day"><span class="pill">NGÀY 2</span><h3>Khám phá thiên đường biển đảo</h3><ul><li>Di chuyển tham quan Đảo Bé.</li><li>Tắm biển, chèo SUP và lặn ngắm san hô tại khu vực được phép.</li><li>Thưởng thức đặc sản địa phương.</li><li>Trở về đảo Lớn nghỉ ngơi.</li></ul></article>
+   <article class="day"><span class="pill">NGÀY 3</span><h3>Tìm về dấu ấn lịch sử</h3><ul><li>Tham quan Hang Câu và núi Thới Lới.</li><li>Tìm hiểu văn hóa, lịch sử Hoàng Sa.</li><li>Mua đặc sản tỏi Lý Sơn làm quà.</li><li>Trở về đất liền, kết thúc hành trình.</li></ul></article>
+  </div>
+  <div class="disclaimer">Lịch trình có thể thay đổi tùy theo thời tiết, lịch tàu và điều kiện biển. Hãy kiểm tra thông tin vận chuyển, giờ tàu và quy định tham quan trước chuyến đi.</div>
+ </div>
+</section>
+
+<section id="reviews">
+ <div class="wrap">
+  <div class="section-top"><div class="eyebrow">07 · Cảm nhận hành trình</div><h2>Du khách nói gì về Lý Sơn?</h2><p>Một vài mẫu cảm nhận minh họa để trình bày giao diện website. Không phải trích dẫn hoặc đánh giá đã được xác minh từ khách hàng thực tế.</p></div>
+  <div class="reviews">
+   <article class="review"><div class="stars">★★★★★</div><p>“Mình ấn tượng nhất với màu nước biển và khung cảnh ở Đảo Bé. Không khí rất dễ chịu, thích hợp để đi cùng nhóm bạn và chụp ảnh.”</p><div class="person"><div class="avatar">M</div><div><strong>Minh Anh</strong><small>Khách du lịch · Cảm nhận minh họa</small></div></div></article>
+   <article class="review"><div class="stars">★★★★★</div><p>“Cảnh quan núi lửa rất đặc biệt. Đứng trên Thới Lới nhìn xuống biển thấy Lý Sơn đẹp theo một cách rất riêng.”</p><div class="person"><div class="avatar">Q</div><div><strong>Quốc Bảo</strong><small>Khách du lịch · Cảm nhận minh họa</small></div></div></article>
+   <article class="review"><div class="stars">★★★★★</div><p>“Mình thích nhất là được tìm hiểu câu chuyện đội Hoàng Sa và thưởng thức những món ăn địa phương. Chuyến đi vừa vui vừa có nhiều điều để học.”</p><div class="person"><div class="avatar">T</div><div><strong>Thu Hà</strong><small>Khách du lịch · Cảm nhận minh họa</small></div></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="bg-sand">
+ <div class="wrap">
+  <div class="section-top"><div class="eyebrow">08 · Góc ảnh Lý Sơn</div><h2>Lưu giữ sắc màu biển đảo</h2><p>Những khung hình gợi cảm hứng cho chuyến đi của bạn.</p></div>
+  <div class="gallery">
+   <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1000&q=85" alt="Sóng biển xanh">
+   <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=85" alt="Bãi biển cát trắng">
+   <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=85" alt="Mặt biển">
+   <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=85" alt="Phong cảnh núi và biển">
+   <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=85" alt="Thiên nhiên">
+  </div>
+  <div class="disclaimer">Ảnh trong bản mẫu là ảnh minh họa phong cảnh biển đảo từ Unsplash, không khẳng định tất cả đều được chụp tại Lý Sơn. Khi nộp bài, nhóm nên thay bằng ảnh Lý Sơn đúng địa danh và ghi nguồn ảnh.</div>
+ </div>
+</section>
+
+<section id="xanh">
+ <div class="wrap">
+  <div class="split">
+   <div><div class="eyebrow">09 · Du lịch có trách nhiệm</div><h2>Giữ mãi màu xanh Lý Sơn</h2>
+    <p>Vẻ đẹp của Lý Sơn là món quà quý giá mà thiên nhiên ban tặng. Vì vậy, mỗi du khách hãy cùng chung tay bảo vệ môi trường biển đảo bằng những hành động thiết thực:</p>
+    <ul><li>Không xả rác xuống biển và bãi cát.</li><li>Hạn chế sử dụng đồ nhựa dùng một lần.</li><li>Không bẻ san hô hoặc phá hoại hệ sinh thái biển.</li><li>Tôn trọng văn hóa và phong tục địa phương.</li><li>Ưu tiên sử dụng dịch vụ du lịch có trách nhiệm.</li></ul>
+   </div>
+   <img class="photo" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1100&q=85" alt="Thiên nhiên xanh tươi">
+  </div>
+ </div>
+</section>
+
+<section class="cta">
+ <div class="wrap"><div class="eyebrow">Lời kết</div><h2>Lý Sơn đang chờ bạn khám phá!</h2>
+ <p>Có những nơi ta đến để du lịch, nhưng cũng có những nơi khiến ta muốn quay trở lại. Hãy để đôi chân chạm vào cát trắng, để làn nước xanh xoa dịu tâm hồn và để những câu chuyện lịch sử làm trái tim thêm tự hào về quê hương Việt Nam.</p>
+ <h3 style="color:#ffdc8a;margin-top:24px">LY SON PARADISE – MỘT LẦN ĐẶT CHÂN ĐẾN, MỘT ĐỜI THƯƠNG NHỚ!</h3>
+ <p><strong>Khám phá thiên nhiên – Trải nghiệm văn hóa – Thưởng thức ẩm thực – Tự hào biển đảo Việt Nam.</strong></p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="section-top"><div class="eyebrow">Gửi lời nhắn</div><h2>Cùng lan tỏa tình yêu Lý Sơn</h2><p>Để lại lời nhắn hoặc góp ý cho website.</p></div>
+  <form class="contact" id="feedback">
+   <label for="name">Họ và tên</label><input id="name" required placeholder="Nhập họ tên của bạn">
+   <label for="email">Email</label><input id="email" type="email" required placeholder="name@example.com">
+   <label for="message">Lời nhắn</label><textarea id="message" required placeholder="Chia sẻ cảm nhận của bạn..."></textarea>
+   <button class="btn" type="submit">Gửi lời nhắn</button>
+   <p id="notice" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap foot">
+  <div><strong>LY SON PARADISE</strong><br><small>Viên ngọc xanh giữa biển khơi · Quảng Ngãi, Việt Nam</small></div>
+  <div><small>Website dự án học tập · Tin học 12</small><br><small>Thông điệp: Du lịch xanh – gìn giữ biển đảo quê hương.</small></div>
+ </div>
+</footer>
+<script>
+document.getElementById('feedback').addEventListener('submit', function(e){
+ e.preventDefault();
+ document.getElementById('notice').textContent='Cảm ơn bạn đã gửi lời nhắn! Đây là biểu mẫu minh họa, dữ liệu chưa được gửi lên máy chủ.';
+ this.reset();
+});
+</script>
+</body>
+</html>
